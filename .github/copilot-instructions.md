@@ -10,7 +10,7 @@ each pull request that needs action to Slack through the shared announcer in
 no longer resolves, weekly and on pull requests that touch it; and
 `.github/workflows/report-failures.yaml` posts a failed run of either to Slack through the shared
 reporter. `.github/dependabot.yml` keeps every action reference up to date. It is not a mirror of another repo's instructions file; unlike
-repos like `docker-mcp` and `send-to-influx`, there is no paired `CLAUDE.md` for this one to
+repos like `docker-mcp` and `johomu`, there is no paired `CLAUDE.md` for this one to
 track.
 
 ## Files
@@ -36,5 +36,5 @@ however it was originally set up, not a GitHub platform restriction on `.github`
 — `github/.github` and plenty of other orgs' `.github` repos have PRs on). `main`'s ruleset already
 required signed commits and blocked force-push/deletion; now that PRs are enabled, it carries the
 same PR-required/squash-only/code-owner-review/Copilot-review shape as every other repo in the org.
-There is no standing carve-out for this repo — treat it the same as `docker-mcp`/`send-to-influx`/
+There is no standing carve-out for this repo — treat it the same as `docker-mcp`/`johomu`/
 `apt`/`homebrew-tap` for branch policy purposes.
