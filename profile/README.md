@@ -2,7 +2,7 @@
 
 # L337.org
 
-**Open-source tools built in the UK.**
+**Smart open-source tools built in the UK.**
 
 <br clear="left">
 
@@ -10,9 +10,9 @@
 
 | Project | What it is | Status |
 |---|---|---|
-| [docker-mcp](https://github.com/L337-org/docker-mcp) | Docker-MCP-Server - An MCP server covering the full management surface of Docker. Manage, maintain and audit multiple docker environments with ease. Available from [PyPI](https://pypi.org/project/docker-mcp-server/), GHCR, and the MCP Registry | [![CI](https://github.com/L337-org/docker-mcp/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/docker-mcp/actions/workflows/premerge.yaml) [![PyPI](https://img.shields.io/pypi/v/docker-mcp-server)](https://pypi.org/project/docker-mcp-server/) |
-| [johomu](https://github.com/L337-org/johomu) | Script to take data from various smart-home APIs and post it to InfluxDB in order to visualise the data in Grafana or control your devices and perform deep analysis via the built-in MCP server. | [![CI](https://github.com/L337-org/johomu/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/johomu/actions/workflows/premerge.yaml) |
-| [quaffed](https://github.com/L337-org/quaffed) | An editing language for making mechanical changes to code quick, accurate and reliable.  N.B. This is in active development and pre-alpha so please don't try using it yet.| [![CI](https://github.com/L337-org/quaffed/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/quaffed/actions/workflows/premerge.yaml) |
+| [docker-mcp](https://github.com/L337-org/docker-mcp) | Docker-MCP-Server - An MCP server covering the full management surface of Docker. Manage, maintain and audit multiple docker environments with ease. With unique features such as per-docker-instance permission control and credential redaction.  Available from [PyPI](https://pypi.org/project/docker-mcp-server/), [GHCR](https://github.com/L337-org/docker-mcp/pkgs/container/docker-mcp-server), [Docker Hub](https://hub.docker.com/r/gavinlucas/docker-mcp-server), the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.L337-org%2Fdocker-mcp-server/versions), and others.| [![CI](https://github.com/L337-org/docker-mcp/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/docker-mcp/actions/workflows/premerge.yaml) [![PyPI](https://img.shields.io/pypi/v/docker-mcp-server)](https://pypi.org/project/docker-mcp-server/) [![docker-mcp MCP server](https://glama.ai/mcp/servers/L337-org/docker-mcp/badges/score.svg)](https://glama.ai/mcp/servers/L337-org/docker-mcp)|
+| [johomu](https://github.com/L337-org/johomu) | Jōhōmu - A data driven smart-home server to help visualise data in Grafana, control your devices using PID and MPC, and perform deep analysis and management via the built-in MCP server. | [![CI](https://github.com/L337-org/johomu/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/johomu/actions/workflows/premerge.yaml) |
+| [quaffed](https://github.com/L337-org/quaffed) | Quaffed - QUAntiFied File EDitor - An editing language to make editing code quick, accurate and reliable.  N.B. This is in active early development and pre-alpha so please don't try using it yet.| [![CI](https://github.com/L337-org/quaffed/actions/workflows/premerge.yaml/badge.svg)](https://github.com/L337-org/quaffed/actions/workflows/premerge.yaml) |
 
 ## Distribution Channels
 
@@ -20,7 +20,7 @@
 |---|---|---|
 | [apt](https://github.com/L337-org/apt) | APT repository for publishing `.deb` packages from org repos, served at [apt.l337.org](https://apt.l337.org). | [![Channel install check](https://github.com/L337-org/apt/actions/workflows/channel-install.yaml/badge.svg)](https://github.com/L337-org/apt/actions/workflows/channel-install.yaml) |
 | [dnf](https://github.com/L337-org/dnf) | DNF repository for publishing `.rpm` packages from org repos, served at [dnf.l337.org](https://dnf.l337.org). | [![Channel install check](https://github.com/L337-org/dnf/actions/workflows/channel-install.yaml/badge.svg)](https://github.com/L337-org/dnf/actions/workflows/channel-install.yaml) |
-| [homebrew](https://github.com/L337-org/homebrew-tap) | Homebrew tap for publishing Mac packages.| [![Publish](https://github.com/L337-org/docker-mcp/actions/workflows/publish-homebrew.yaml/badge.svg)](https://github.com/L337-org/docker-mcp/actions/workflows/publish-homebrew.yaml) |
+| [homebrew](https://github.com/L337-org/homebrew-tap) | Homebrew tap for publishing Mac packages.| [![Channel install check](https://github.com/L337-org/homebrew-tap/actions/workflows/channel-install.yaml/badge.svg)](https://github.com/L337-org/homebrew-tap/actions/workflows/channel-install.yaml) |
 
 ## Installing from the APT repo
 
@@ -47,4 +47,4 @@ One tap covers every L337-org package:
 
 ---
 
-Maintained by [@GavinLucas](https://github.com/GavinLucas) · [l337.org](https://l337.org)
+Maintained by [@GavinLucas](https://github.com/GavinLucas) · [L337.org](https://L337.org)
